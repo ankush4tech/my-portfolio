@@ -1,0 +1,50 @@
+.skills-grid {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.skill-item {
+  margin-bottom: 2rem;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.skill-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.skill-percentage {
+  color: #3498db;
+  font-weight: 500;
+}
+
+.skill-bar {
+  height: 10px;
+  background: #ecf0f1;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #3498db, #2980b9);
+  border-radius: 5px;
+  transition: width 1s ease-in-out;
+  animation: fillBar 1.5s ease-in-out;
+}
+
+@keyframes fillBar {
+  from { width: 0%; }
+}
+
+@media (max-width: 768px) {
+  .skill-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
